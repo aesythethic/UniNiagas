@@ -1,12 +1,12 @@
 export type Product = { id:string; name:string; category:string; price:number; oldPrice?:number; badge?:string; image:string; tone:string; description:string; seller:string };
 export const products:Product[] = [
- {id:'p1',name:'Headphone Studio Lite',category:'Elektronik',price:89,oldPrice:129,badge:'Terlaris',image:'photo-1505740420928-5e560c06d30e',tone:'sand',description:'Audio jernih dengan reka bentuk ringan untuk belajar dan bergerak.',seller:'AudioLab Kampus'},
- {id:'p2',name:'Beg Harian Canvas',category:'Gaya hidup',price:59,badge:'Pilihan kampus',image:'photo-1553062407-98eeb64c6a62',tone:'sage',description:'Beg serbaguna yang tahan lasak untuk kelas dan hujung minggu.',seller:'Ruang Reka'},
- {id:'p3',name:'Botol Termal 650ml',category:'Gaya hidup',price:35,image:'photo-1602143407151-7111542de6e8',tone:'blue',description:'Kekal segar sepanjang hari dengan botol keluli tahan karat.',seller:'Daily Goods'},
- {id:'p4',name:'Lampu Meja Minimal',category:'Rumah',price:72,oldPrice:88,image:'photo-1507473885765-e6ed057f782c',tone:'cream',description:'Pencahayaan lembut untuk fokus pada setiap sesi ulang kaji.',seller:'Ruang Reka'},
- {id:'p5',name:'Kamera Instax Mini',category:'Elektronik',price:299,badge:'Stok terhad',image:'photo-1516035069371-29a1b244cc32',tone:'pink',description:'Simpan memori kampus dalam cetakan segera yang comel.',seller:'Kamera Kita'},
- {id:'p6',name:'Notebook Grid Set',category:'Alat tulis',price:22,image:'photo-1531346878377-a5be20888e57',tone:'lavender',description:'Set buku nota berkualiti untuk idea, lakaran dan rancangan.',seller:'Kertas & Co.'},
- {id:'p7',name:'Papan Kekunci Kompak',category:'Elektronik',price:115,oldPrice:149,image:'photo-1587829741301-dc798b83add3',tone:'blue',description:'Papan kekunci mekanikal ringkas untuk ruang belajar anda.',seller:'Tech Corner'},
- {id:'p8',name:'Kopi Drip Kampus',category:'Makanan',price:18,badge:'Buatan lokal',image:'photo-1495474472287-4d71bcdd2085',tone:'sand',description:'Kopi drip panggang segar daripada kafe pelajar tempatan.',seller:'Kopi Sore'}
+ {id:'p1',name:'Kuki coklat buatan sendiri',category:'Makanan',price:12,badge:'Pilihan kampus',image:'photo-1499636136210-6f4ee915583e',tone:'sand',description:'Kuki coklat rangup dibakar segar oleh peniaga kampus.',seller:'Dapur Hani'},
+ {id:'p2',name:'Set buku rujukan pengurusan',category:'Buku',price:35,image:'photo-1507842217343-583bb7270b66',tone:'sage',description:'Buku rujukan terpakai dalam keadaan baik untuk pelajar.',seller:'Aina Sofea'},
+ {id:'p3',name:'Rekaan poster & slaid',category:'Servis',price:20,image:'photo-1498050108023-c5249f4df085',tone:'blue',description:'Servis reka bentuk poster dan slaid untuk tugasan dan acara.',seller:'Studio Faris'},
+ {id:'p4',name:'Beg harian kampus',category:'Barangan',price:18,image:'photo-1553062407-98eeb64c6a62',tone:'cream',description:'Beg serbaguna yang ringan untuk kelas dan hujung minggu.',seller:'Nurin Craft'},
+ {id:'p5',name:'Kelas asas pengaturcaraan',category:'Servis',price:25,oldPrice:30,image:'photo-1516321318423-f06f85e504b3',tone:'pink',description:'Sesi bimbingan asas pengaturcaraan secara dalam talian.',seller:'Studio Faris'},
+ {id:'p6',name:'Kalkulator saintifik terpakai',category:'Barangan',price:40,image:'photo-1509228468518-180dd4864904',tone:'lavender',description:'Kalkulator saintifik terpakai yang telah diuji dan berfungsi.',seller:'Aina Sofea'},
+ {id:'p7',name:'Novel untuk hujung minggu',category:'Buku',price:15,image:'photo-1519682337058-a94d519337bc',tone:'blue',description:'Novel pilihan untuk berehat selepas minggu kuliah.',seller:'Pusat Pelajar'},
+ {id:'p8',name:'Bowl makan tengah hari',category:'Makanan',price:14,badge:'Buatan lokal',image:'photo-1512621776951-a57141f2eefd',tone:'sage',description:'Hidangan segar daripada dapur komuniti kampus.',seller:'Dapur Hani'}
 ];
-export const categories=['Semua','Elektronik','Gaya hidup','Rumah','Alat tulis','Makanan'];
+export const categories=['Semua','Makanan','Buku','Barangan','Servis'];
